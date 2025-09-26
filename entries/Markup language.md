@@ -1,0 +1,3 @@
+#Markup language
+
+A markup language is a text-encoding system which specifies the structure and formatting of a document and potentially the relationships among its parts.
